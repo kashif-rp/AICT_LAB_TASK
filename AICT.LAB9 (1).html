@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information and Registration Portal</title>
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=wljywr7vflmlyX8GJzKIUhSXL4ZDy0p0eQ9xBFJFnafdNldVuhQKBIizQh3onpws6pYuhgjuWUNzzdxL9OinSumOwi-Crjcy67TVWWkYL7NxyHhmwI7dkL2tyRA58lqXQs9NmsyG1VhjEKwBuPJnFiFxB6GZ0CR5ylg07QlJcciyRKN0SoiRuM9PUGBD_lxpKSwWejjJjZZKatReFqcS2aPaaSR1uZVKrboZqSEKOBq3JExeegqIAZuOKl0s1Tpf" charset="UTF-8"></script><style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+    header { background: #183b5b; color: white; padding: 24px; text-align: center; }
+    nav { background: #24577d; padding: 14px; text-align: center; }
+    nav a { color: white; margin: 0 12px; text-decoration: none; font-weight: bold; }
+    main { max-width: 950px; margin: 24px auto; padding: 0 16px; }
+    section { background: white; margin-bottom: 20px; padding: 22px; border-radius: 8px; }
+    h2 { color: #183b5b; margin-top: 0; }
+    .profile { display: flex; gap: 20px; align-items: center; }
+    .profile img { width: 120px; height: 120px; border-radius: 8px; object-fit: cover; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    caption { font-weight: bold; padding: 10px; }
+    th, td { border: 1px solid #bbb; padding: 10px; text-align: center; }
+    th, tfoot { background: #e7eef4; }
+    label { display: block; margin: 12px 0 5px; }
+    input[type="text"], input[type="email"], input[type="password"], select, textarea {
+      width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #aaa; border-radius: 4px;
+    }
+    .choice label { display: inline-block; margin-right: 16px; }
+    button { margin-top: 16px; padding: 10px 22px; background: #183b5b; color: white; border: 0; border-radius: 4px; }
+    footer { text-align: center; padding: 18px; color: #555; }
+  </style>
+</head>
+<body>
+  <header id="home">
+    <h1>Student Information and Registration Portal</h1>
+    <p>Welcome to the Student Portal</p>
+  </header>
+ 
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#student-info">Student Information</a>
+    <a href="#timetable">Class Timetable</a>
+    <a href="#registration">Registration Form</a>
+    <a href="https://jinnah.edu/" target="_blank" rel="noopener">University Website</a>
+  </nav>
+ 
+  <main>
+    <section id="student-info">
+      <h2>Student Information</h2>
+      <div class="profile">
+        <img alt="Student profile picture" width="120" height="120"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' fill='%23dce7ef'/%3E%3Ccircle cx='60' cy='42' r='22' fill='%23758da2'/%3E%3Cpath d='M18 112c3-27 19-42 42-42s39 15 42 42' fill='%23758da2'/%3E%3C/svg%3E">
+        <div>
+          <p><strong>Name:</strong>Kashif Ali</p>
+          <p><strong>Student ID:</strong> FABSCS0068</p>
+          <p><strong>Department:</strong> Computer Science</p>
+        </div>
+      </div>
+    </section>
+ 
+    <section id="timetable">
+      <h2>Class Timetable</h2>
+      <table>
+        <caption>Weekly Class Timetable</caption>
+        <thead>
+          <tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>09:00 - 10:00</th><td>Computer Programming</td><td>Calculus</td><td>English</td><td>AICT</td><td>Programming</td></tr>
+          <tr><th>10:00 - 11:00</th><td>Calculus</td><td>Programming</td><td>AICT</td><td>English</td><td>Free</td></tr>
+          <tr><th>11:00 - 12:00</th><td>AICT</td><td>English</td><td>Programming</td><td>Calculus</td><td>Free</td></tr>
+          <tr><th>12:00 - 01:00</th><td>English</td><td>AICT</td><td>Calculus</td><td>Programming</td><td>Free</td></tr>
+          <tr><th>01:00 - 02:00</th><td>Islamic Studies</td><td>Free</td><td>Islamic Studies</td><td>Free</td><td>Free</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><th colspan="5">Total number of weekly classes</th><td>16</td></tr>
+        </tfoot>
+      </table>
+    </section>
+ 
+    <section id="registration">
+      <h2>Student Registration Form</h2>
+      <form>
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+ 
+        <label for="studentid">Student ID</label>
+        <input type="text" id="studentid" name="studentid" placeholder="Enter your student ID" required>
+ 
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+ 
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter password" required>
+ 
+        <label>Gender</label>
+        <div class="choice">
+          <label><input type="radio" name="gender" value="Male"> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+ 
+        <label for="department">Department</label>
+        <select id="department" name="department">
+          <option value="">Select Department</option>
+          <option>Computer Science</option>
+          <option>Software Engineering</option>
+          <option>Artificial Intelligence</option>
+        </select>
+ 
+        <label>Skills</label>
+        <div class="choice">
+          <label><input type="checkbox" name="skills" value="HTML"> HTML</label>
+          <label><input type="checkbox" name="skills" value="CSS"> CSS</label>
+          <label><input type="checkbox" name="skills" value="JavaScript"> JavaScript</label>
+        </div>
+ 
+        <label for="info">Additional Information</label>
+        <textarea id="info" name="info" rows="4" placeholder="Write additional information"></textarea>
+ 
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+  <footer>Student Information and Registration Portal</footer>
+</body>
+</html>
